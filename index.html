@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#060509" />
+    <title>Merry Christmas</title>
+    <style>
+      body {
+        margin: 0;
+        background: #060509;
+        color: #f4ead8;
+        font: 16px system-ui;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100dvh;
+        touch-action: none;
+        cursor: grab;
+      }
+      canvas:active {
+        cursor: grabbing;
+      }
+      p {
+        position: absolute;
+        top: 48%;
+        width: 100%;
+        text-align: center;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      aria-label="圣诞树。点击或按空格散开和聚合，拖动旋转，按 M 开关音乐。"
+    ></canvas>
+    <p role="status">正在点亮圣诞树…</p>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
